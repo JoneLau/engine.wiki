@@ -2,6 +2,6 @@ Welcome to the engine wiki!
 
 - [ ] D
 - [ ] F
-- [ ] C
-- [ ] B
-- [ ] A
+- [x] C
+- [x] B
+- [x] A
